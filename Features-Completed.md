@@ -12,3 +12,12 @@
 12. Redirect to sign in after successful signup and if unauthenticated user points to /add-book
 13. Backend Hosted at admin.onehousesolution.com/admin [Email: admin@admin.com, Password: admin]
 14. Frontend Hosted at dev.onehousesolution.com
+15. Redirect to sign in page if unauthenticated user points to /add-book
+16. Books Detail api call
+17. Add books api
+18. Mobile Navigation
+19. Error display
+20. Books crud from site.
+21. Force logout user after refresh token expires
+22. Search and filter.
+23. Silent logging in user when access token expired and refresh token still valid.
