@@ -10,7 +10,7 @@
 10. Send email on creating and updating books.
 11. Error handling in redux.
 12. Redirect to sign in after successful signup and if unauthenticated user points to /add-book
-13. Backend Hosted at admin.onehousesolution.com/admin [Email: admin@admin.com, Password: admin]
+13. Backend Hosted at admin.onehousesolution.com [Email: admin@admin.com, Password: admin]
 14. Frontend Hosted at dev.onehousesolution.com
 15. Redirect to sign in page if unauthenticated user points to /add-book
 16. Books Detail api call
